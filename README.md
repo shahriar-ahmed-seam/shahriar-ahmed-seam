@@ -73,6 +73,7 @@ Fault-tolerant microservices, offline-first architectures for low-connectivity e
 
 <!-- ─────────────────────────── FEATURED PROJECTS ─────────────────────────── -->
 
+<!--
 ## Featured Projects
 
 A selected few from 85+ repositories. [Browse all &rarr;](https://github.com/shahriar-ahmed-seam?tab=repositories)
@@ -147,6 +148,7 @@ A framework with lesion-aware hierarchical gating for robust brain lesion segmen
 </table>
 
 ---
+-->
 
 <!-- ─────────────────────────── TECH STACK ─────────────────────────── -->
 
